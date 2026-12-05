@@ -87,6 +87,12 @@ function Hero({ heroSlides }) {
       <Marquee />
 
       <div className="wrap">
+        <Link to="/knowcon-2027" className="knowcon-cta">
+          Click here for KALA KNOWCON-2027 →
+        </Link>
+      </div>
+
+      <div className="wrap">
         <div className="hero__bg">
           {heroSlides.map((src, i) => (
             <img key={i} src={src} alt="" className={i === slide ? "is-on" : ""} />
